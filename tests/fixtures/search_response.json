@@ -1,0 +1,134 @@
+{
+ "statusCode": 200,
+ "message": "Success",
+ "result": {
+  "pagination": {
+   "size": 3,
+   "expected_size": 3,
+   "total_size": 3,
+   "orderby": "display_date:desc"
+  },
+  "articles": [
+   {
+    "id": "EXAMPLE0003",
+    "canonical_url": "/world/example-headline-number-3-2026-01-04/",
+    "website": "reuters",
+    "title": "Example headline number 3",
+    "basic_headline": "Example headline number 3",
+    "description": "An example summary\u200b for story 3.",
+    "published_time": "2026-01-04T08:00:00.000Z",
+    "updated_time": "2026-01-04T09:00:00.000Z",
+    "display_time": "2026-01-04T09:00:00.000Z",
+    "word_count": 403,
+    "read_minutes": 2,
+    "content_code": "metered",
+    "article_type": "Standard",
+    "primary_tag": {
+     "description": "Example Topic",
+     "text": "EX:TOPIC"
+    },
+    "kicker": {
+     "name": "World",
+     "path": "/world/",
+     "names": [
+      "World",
+      "World"
+     ]
+    },
+    "authors": [
+     {
+      "name": "Jane Doe"
+     },
+     {
+      "name": "John Example"
+     }
+    ],
+    "company_rics": null,
+    "thumbnail": {
+     "url": "https://example.com/img/3.jpg",
+     "type": "image"
+    }
+   },
+   {
+    "id": "EXAMPLE0004",
+    "canonical_url": "/world/example-headline-number-4-2026-01-05/",
+    "website": "reuters",
+    "title": "Example headline number 4",
+    "basic_headline": "Example headline number 4",
+    "description": "An example summary\u200b for story 4.",
+    "published_time": "2026-01-05T08:00:00.000Z",
+    "updated_time": "2026-01-05T09:00:00.000Z",
+    "display_time": "2026-01-05T09:00:00.000Z",
+    "word_count": 404,
+    "read_minutes": 2,
+    "content_code": "metered",
+    "article_type": "Standard",
+    "primary_tag": {
+     "description": "Example Topic",
+     "text": "EX:TOPIC"
+    },
+    "kicker": {
+     "name": "World",
+     "path": "/world/",
+     "names": [
+      "World",
+      "World"
+     ]
+    },
+    "authors": [
+     {
+      "name": "Jane Doe"
+     },
+     {
+      "name": "John Example"
+     }
+    ],
+    "company_rics": null,
+    "thumbnail": {
+     "url": "https://example.com/img/4.jpg",
+     "type": "image"
+    }
+   },
+   {
+    "id": "EXAMPLE0005",
+    "canonical_url": "/world/example-headline-number-5-2026-01-06/",
+    "website": "reuters",
+    "title": "Example headline number 5",
+    "basic_headline": "Example headline number 5",
+    "description": "An example summary\u200b for story 5.",
+    "published_time": "2026-01-06T08:00:00.000Z",
+    "updated_time": "2026-01-06T09:00:00.000Z",
+    "display_time": "2026-01-06T09:00:00.000Z",
+    "word_count": 405,
+    "read_minutes": 2,
+    "content_code": "metered",
+    "article_type": "Standard",
+    "primary_tag": {
+     "description": "Example Topic",
+     "text": "EX:TOPIC"
+    },
+    "kicker": {
+     "name": "World",
+     "path": "/world/",
+     "names": [
+      "World",
+      "World"
+     ]
+    },
+    "authors": [
+     {
+      "name": "Jane Doe"
+     },
+     {
+      "name": "John Example"
+     }
+    ],
+    "company_rics": null,
+    "thumbnail": {
+     "url": "https://example.com/img/5.jpg",
+     "type": "image"
+    }
+   }
+  ]
+ }
+}
